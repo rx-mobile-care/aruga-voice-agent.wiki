@@ -8,7 +8,7 @@ My mom’s story is not unique, it is shared by millions worldwide and we hope w
 
 ### Humanitarian Protection in Times of Disaster is one of this year’s Call for Code Challenge theme. _**Project Aruga**_ focuses on strengthening a community by providing a local community emergency support system during and after a catastrophe. 
 
-_**Aruga**_ has 3 major services,  the _**medical vault**_ which holds medical information that can be retrieved during emergencies, the _**community emergency hotline**_ and _**accreditation of Aruga centers**_ that could be activated in times of disaster, with great focus on education and information, all of which can be crucial in any search and rescue mission.
+_**Aruga**_ has 3 major services,  the _**medical vault**_ which holds medical information and is connected to a smart medical bracelet, the _**community emergency hotline**_ and _**accreditation of Aruga centers**_ that could be activated in times of disaster, with great focus on education and information, all of which can be crucial in any search and rescue mission.
 
 _**Project Aruga**_ is hosted on IBM cloud, the community emergency hotline mirrors the commonly used 911 number and uses the IBM voice agent  with a Twilio number. Watson assistant provides information through the community emergency hotline where medical information stored in the medical vault can be retrieved in case of an emergency. A web app hosted in the cloud uses an agent bot that can handle multi domain specific bots which in our demo  we will show how we are able to address different protocols in the most common emergency scenarios which are as follows _**Conflagration / Fire, Traffic accident, Mass casualties, Hazardous materials, Forest fire, Flood and Earthquake.**_ 
 
