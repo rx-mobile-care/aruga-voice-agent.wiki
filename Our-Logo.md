@@ -1,0 +1,1 @@
+![Aruga Logo](https://miro.medium.com/max/770/1*PAimkYZsVfJ-srOhgipLXw.png)
