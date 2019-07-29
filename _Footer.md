@@ -1,1 +1,1 @@
-For more information about the Project Aruga, please send us an email to hello (at) rxmobilecare.com
+For more information about the Project Aruga, please send us an email to hello (@) rxmobilecare.com
