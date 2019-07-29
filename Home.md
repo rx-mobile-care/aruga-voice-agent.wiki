@@ -4,6 +4,9 @@ Project Aruga is an open source project. This is our entry to the #CallforCode20
 
 ## Code Patterns Used for Project Aruga
 
+### Additional information can be found [here](https://cloud.ibm.com/docs/services/voice-agent?topic=voice-agent-getting-started)
+
+
 ### Voice Agent
 [Voice Agent](https://github.com/rx-mobile-care/aruga-voice-agent)
 
