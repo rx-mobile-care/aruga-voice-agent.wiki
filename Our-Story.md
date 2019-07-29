@@ -16,6 +16,6 @@ All information which are emergency scenario specific like _**Characteristics, V
 
 _**Project Aruga**_ can easily be replicated, especially in developing countries where there is no national emergency hotline or support system found in first world countries.  
 
-_**Project Aruga**_ takes inspiration from FEMA (Federal Emergency Management Agency), and take their slogan _**“You Are the Help Until Help Arrives”,**_ to the next level. _**Project Aruga **_ believes in times of natural calamities and catastrophe, _**“The Community is the Help Until Government Help Arrives”.**_
+_**Project Aruga**_ takes inspiration from _**FEMA (Federal Emergency Management Agency),**_ and take their slogan _**“You Are the Help Until Help Arrives”,**_ to the next level. _**Project Aruga**_ believes in times of natural calamities and catastrophe, _**“The Community is the Help Until Government Help Arrives”.**_
 
 _**Project Aruga**_ is here to empower communities around the world and provide Humanitarian Protection in Times of Disaster.
