@@ -4,3 +4,17 @@ Project Aruga is an open source project. This is our entry to the #CallforCode20
 
 ## Code Patterns Used for Project Aruga
 
+### Voice Agent
+[Voice Agent](https://github.com/rx-mobile-care/aruga-voice-agent)
+
+### Agent Bot with multi domain bots
+
+[Agent Bot](https://github.com/rx-mobile-care/watson-assistant-multi-bot-agent)
+
+### Slack chatbot with database
+
+[Slack chatbot with database](https://github.com/rx-mobile-care/slack-chatbot-database-watson)
+
+
+
+
